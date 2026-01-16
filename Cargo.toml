@@ -1,0 +1,14 @@
+[package]
+name = "comptool"
+version = "0.1.0"
+description = "A tool to preform composite material calculations"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+authors = ["Tom Powell <tpowell1@mines.edu>"]
+edition = "2024"
+categories = ["commmand-line-utilities"]
+rust-version = "1.92.0"
+[dependencies]
+nalgebra = "0.34.1"
+toml = "0.9.11"
+serde = "1.0"
